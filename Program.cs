@@ -37,6 +37,12 @@ namespace CLIAcn
             if (serverAddress != null) serverAddress = serverAddress.Trim();
             else serverAddress = "";
             
+            if (serverAddress.ToLower().Contains("free.soulisall.city"))
+            {
+                Console.WriteLine("Connection to this server is blocked.");
+                return;
+            }
+            
             Console.Write("Enter The Server's Port: ");
             string portInput = Console.ReadLine();
             if (portInput != null) portInput = portInput.Trim();
